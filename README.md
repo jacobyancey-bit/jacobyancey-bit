@@ -1,59 +1,38 @@
-# Hi, I'm Jacob Yancey 👋
-### Software Engineer • U.S. Army Veteran • B.S. Computer Science (3.8 GPA)
+# Hi, I'm Jacob
 
-Full-Stack, Cloud & Systems Software Engineer based in **Huntsville, Alabama** and founder of **Dangling Dice Studios**. I architect production web APIs, cross-platform Flutter & React apps, distributed job pipelines, and privacy-first software across **Node.js/TypeScript, C# (.NET 10), Flutter, PostgreSQL/SQLite, and Redis**.
+Independent software developer and U.S. Army veteran behind **[Dangling Dice Studios](https://dangling-dice-studios.com)**. I build practical Android apps, browser tools, and backend APIs across Node.js/TypeScript, Go, C# (.NET), Flutter, C++, and Python.
 
-<p align="left">
-  <a href="https://dangling-dice-studios.com"><img alt="Website" src="https://img.shields.io/badge/Dangling%20Dice%20Studios-057873?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/jacob-yancey-085151372/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Jacob%20Yancey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:Jacob.yanceyang@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-1D9BF0?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+- Studio homepage: [dangling-dice-studios.com](https://dangling-dice-studios.com)
+- Android apps showcase: [apps.dangling-dice-studios.com](https://apps.dangling-dice-studios.com)
+- Testing methodology and public benchmarks: [dangling-dice-studios.com/methodology](https://dangling-dice-studios.com/methodology)
 
 ---
 
-## 🚀 Featured Production Builds
+## Shipped Products
 
-| Project | Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **Rx Savings Watch** | `Flutter` `Node.js` `Express` `SQLite` `Stripe` `Railway` | Zero-PHI medication savings & refill tracker with multi-source federal ingestion (FDA Orange Book, DailyMed, RxNorm, CMS NADAC, CMS NPI), B2B Pharmacy Portal (`/partners`), Stripe webhooks, and 24 Flutter + Node test suites. | [Live App](https://rx.dangling-dice-studios.com) · [Repo](https://github.com/jacobyancey-bit/rx_savings_watch) |
-| **Dangling Dice Studios** | `Node.js` `Express` `Vite` `MongoDB` `Stripe` `Web Audio` | Production 5-subdomain monorepo serving 21+ stateless microservices, zero-latency client-side Web Audio DSP, provably fair HMAC-SHA256 RNG, Stripe subscriptions, and a 7-scenario security regression suite. | [Live Site](https://dangling-dice-studios.com) · [Repo](https://github.com/jacobyancey-bit/dangling-dice-website) |
-| **QuoteHubDotNet** | `C#` `ASP.NET Core 10` `PostgreSQL` `OpenTelemetry` `Docker` | Multi-cloud Clean Architecture REST API with `ProblemDetails`, tiered `RateLimiter`, `OutputCache`, JWT Auth, dynamic SVG card rendering, and GitHub Actions CI/CD to **Azure Container Apps** & **Railway**. | [Live API Docs](https://quotehub-api-production.up.railway.app) |
-| **Stateless Compute API Platform** | `TypeScript` `Fastify` `Next.js` `PostgreSQL` `Redis` | Deterministic pure-ESM compute engine suite (`@dangling-dice/*`) and interactive developer sandboxes built for zero external dependencies and low-latency API execution. | [Repo](https://github.com/jacobyancey-bit/api-platform) |
-| **Code_Craft** | `TypeScript` `Fastify` `React` `Flutter` `Prisma` `PostgreSQL` | 5-application field service & customer management monorepo (central REST/WebSocket API, 2 React web portals, 2 Flutter mobile apps) backed by PostgreSQL & Redis. | [Repo](https://github.com/jacobyancey-bit/code-craft) |
-| **Titrate Health** | `TypeScript` `Express` `Next.js` `Prisma` `PostgreSQL` `Redis` | Clinical weight management & GLP-1 titration telehealth platform with structured clinical state workflows and PostgreSQL/Redis persistence. | [Repo](https://github.com/jacobyancey-bit/titrate-health) |
+- **[Tutor Calculator](https://dangling-dice-studios.com/tutor-calculator/)** — Android step-by-step math solver, homework photo scanner, scientific and graphing calculators, and unit converter. ([Public accuracy eval](https://github.com/jacobyancey-bit/dangling-dice-website/blob/main/evals/tutor-accuracy/RESULTS.md))
+- **[Dangling Dice VPN](https://vpn.dangling-dice-studios.com/)** — No-account WireGuard VPN for Android, Android TV, and desktop with gateways in Atlanta, San Francisco, and London, optional AdGuard DNS filtering, split tunneling, and Stealth Mode over HTTPS 443. ([Public live eval](https://github.com/jacobyancey-bit/dangling-dice-website/blob/main/evals/vpn-verification/RESULTS.md))
+- **[Rx Savings Watch](https://rx.dangling-dice-studios.com/)** — On-device medication tracker for caregivers with dose reminders, refill countdowns, and FDA generic launch and shortage alerts. ([Public clinical accuracy eval](https://github.com/jacobyancey-bit/dangling-dice-website/blob/main/evals/rx-accuracy/RESULTS.md))
 
 ---
 
-## 📱 Mobile, AI & Privacy-First Utilities
+## Selected Public Repositories
 
-- **[DocScanner](https://github.com/jacobyancey-bit/doc-scanner)** — 100% on-device Android document scanner using **Android ML Kit** (auto edge detection & perspective warping), client-side `pdf-lib` PDF stitching, and QR desktop pairing.
-- **[Ambient Sleep](https://github.com/jacobyancey-bit/ambient_sleep)** — Offline, subscription-free Android multi-channel white noise & ambient audio mixer with smooth fade-out sleep timers and `WAKE_LOCK` background audio.
-- **[AI Workflow Studio (Leviathan)](https://github.com/jacobyancey-bit/ai-workflow-studio)** — Distributed scraping & LLM evaluation pipeline powered by **BullMQ (Redis)**, **Playwright**, **Supabase**, **Next.js**, and **Electron**.
-- **[AI Learning Calculator](https://github.com/jacobyancey-bit/ai-learning-calculator)** — Cross-platform Flutter AI math tutor using **Google Gemini API**, Riverpod, local SQLite history, and on-device **GGUF/llama.cpp** exploration via Dart FFI.
-
----
-
-## 🛠️ Tech Stack
-
-- **Languages:** `C#` · `TypeScript` · `JavaScript (ES6+)` · `Dart` · `Python` · `Java 17` · `C++17` · `SQL`
-- **Backend & Web:** `ASP.NET Core 10` · `Node.js` · `Express` · `Fastify` · `Spring Boot` · `React` · `Next.js` · `Vite` · `OpenAPI / Scalar`
-- **Cloud & Data:** `Azure Container Apps` · `Railway` · `Render` · `Cloudflare Workers` · `PostgreSQL / Supabase` · `MongoDB` · `SQLite` · `Redis / BullMQ` · `Firebase`
-- **Mobile, AI & Systems:** `Flutter` · `Android SDK` · `Android ML Kit` · `Google Gemini API` · `Playwright` · `Web Audio API / DSP` · `Win32 API`
-- **Security, DevOps & QA:** `JWT / RBAC` · `Helmet / CSP` · `HMAC-SHA256` · `OpenTelemetry` · `Docker` · `GitHub Actions CI/CD` · `node:test` · `xUnit` · `Mockito`
+| Repository | Stack | Summary |
+| :--- | :--- | :--- |
+| **[dangling-dice-website](https://github.com/jacobyancey-bit/dangling-dice-website)** | Node.js, Express, Vite, MongoDB | Main studio website, app showcase, browser music/audio tools, REST APIs, and public evaluation suites. |
+| **[aethersat-sil](https://github.com/jacobyancey-bit/aethersat-sil)** | C++17, Python, ZeroMQ | Spacecraft software-in-the-loop simulator with RK4 orbital propagation, CCSDS packet framing, and automated CI tests. |
+| **[omnisound](https://github.com/jacobyancey-bit/omnisound)** | C#, WPF (.NET) | Windows desktop game audio equalizer, volume limiter, and directional audio tool. |
+| **[ambient_sleep](https://github.com/jacobyancey-bit/ambient_sleep)** | TypeScript, React Native, Expo | Offline Android ambient sound mixer for sleep audio with fade-out timers. |
+| **[doc-scanner](https://github.com/jacobyancey-bit/doc-scanner)** | Android, ML Kit, TypeScript | On-device document scanner with edge detection and local PDF export. |
+| **[code-craft](https://github.com/jacobyancey-bit/code-craft)** | TypeScript, Fastify, React, Flutter, PostgreSQL | Field service and customer management monorepo with shared API, web portals, and mobile apps. |
+| **[titrate-health](https://github.com/jacobyancey-bit/titrate-health)** | TypeScript, Express, Prisma, PostgreSQL, Next.js | Weight management and GLP-1 titration web platform. |
+| **[api-platform](https://github.com/jacobyancey-bit/api-platform)** | TypeScript, Fastify, Next.js | Deterministic compute utilities and browser API sandboxes. |
+| **[software-engineering-portfolio](https://github.com/jacobyancey-bit/software-engineering-portfolio)** | Java 17, Spring Boot 3, C++17, Python, MongoDB | Static engineering portfolio covering a Spring Boot REST service, C++17 hash table and graph benchmarks, and a hardened MongoDB DAO. |
 
 ---
 
-## 🎓 Background & Credentials
+## Contact
 
-- **U.S. Army Veteran (2010 – 2022):** 12 years as an All-Source Intelligence Analyst & Security Manager (Top-Secret clearance)
-- **Education:** B.S. Computer Science (SNHU, 3.8 GPA) · M.S. Computer Science (SNHU, Starting Dec 2026) · A.S. Intelligence Operations (4.0 GPA)
-- **Certifications:** CompTIA Security+ (Packt) · Google Advanced Data Analytics · Google Data Analytics
-
----
-
-## 📫 Connect
-
-Open to **Software Engineer / Full-Stack / Backend (.NET, Node.js/TypeScript, Cloud, Security)** opportunities in Huntsville, AL or remote.
-
-- **Email:** [Jacob.yanceyang@gmail.com](mailto:Jacob.yanceyang@gmail.com)
-- **LinkedIn:** [linkedin.com/in/jacob-yancey-085151372](https://www.linkedin.com/in/jacob-yancey-085151372/)
+- Website: [dangling-dice-studios.com](https://dangling-dice-studios.com)
+- Support email: [support.danglingdicestudios@gmail.com](mailto:support.danglingdicestudios@gmail.com)
